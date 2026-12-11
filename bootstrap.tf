@@ -24,10 +24,11 @@ provider "aws" {
 terraform {
   required_version = ">= 1.10.6"
 
+  # provider versions are pinned exactly, .terraform.lock.hcl pins their checksums (update both together)
   required_providers {
     aws = {
       source                = "hashicorp/aws"
-      version               = "~> 6.0"
+      version               = "6.75.0"
       configuration_aliases = []
     }
   }
